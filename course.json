@@ -1,0 +1,20 @@
+{
+  "nom": "ihm-swing-10-composants-avances-2026",
+  "titre": "IHM & Ergonomie",
+  "description": "Codes sources utilisés dans les cours 10 à 14 d'IHM SWING : Composants avancés Swing.",
+  "matiere": "ihm-swing",
+  "numero": "10",
+  "theme": "composants-avances",
+  "matiereLibelle": "ihm-swing",
+  "themeLibelle": "composants avancés",
+  "sources": "sources",
+  "annee": "2026",
+  "anneeUniversitaire": "2026-2027",
+  "topics": ["ihm", "java", "swing"],
+  "licence": "apache-2.0",
+  "visibilite": "public",
+  "organisation": "killianreine",
+  "url": "https://github.com/killianreine/ihm-swing-10-composants-avances-2026",
+  "auteur": "Killian Reine",
+  "cree": "2026-11-29T22:23:00+01:00"
+}
